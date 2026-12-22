@@ -78,7 +78,7 @@ You need a FormUp account. Get the app at useformup.com.
 
 | Field | What to enter |
 | - | - |
-| Repository | thezeusexperience-lgtm/formup-claude-plugin |
+| Repository | thezeusexperience-lgtm/formup-claude-plugin (on GitHub, private for now) |
 | Plugin path | formup |
 | Branch | main |
 
@@ -97,7 +97,7 @@ The repository can stay private through validation and submission (the portal as
 
 ## Open items before publishing
 
-1. **Server update live.** Version 1.7.0 adds the title and the read-only or destructive annotation the directory requires on every tool. Check: the Tools step shows no flags.
+1. **Server update.** Done 2026-12-21: version 1.7.0 is live with the title and the read-only or destructive annotation the directory requires on every tool. Check in the portal: the Tools step shows 45 tools and no flags.
 2. **Server address.** The review criteria say the server's domain should match the service. FormUp's server answers on a supabase.co address, which is disclosed in the README. If a reviewer objects, the fix is to serve it from a useformup.com address.
 3. **Privacy policy.** The policy at useformup.com/privacy-policy does not mention AI assistant connections. Proposed section:
 

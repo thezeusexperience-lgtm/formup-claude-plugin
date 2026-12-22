@@ -18,6 +18,11 @@
 - The repo may stay private through validation and submission; it must be public before the listing goes live.
 - After the listing is live, a push to `main` is a new plugin version: it is scanned again. Raise `version` in `plugin.json` with every change.
 
+## State on 2026-12-21
+- Server version 1.7.0 (titles and annotations on all 45 tools) is live: deployed on Pat's "go" and checked against the local source.
+- This repo is on GitHub as `thezeusexperience-lgtm/formup-claude-plugin`, private, branch `main`, pushed on the same "go". The manifest's repository, documentation and support links use that name; change all three together if the repo moves. Making it public is Pat's call.
+- Not done: the two portal submissions, the privacy policy section, making the repo public.
+
 ## Commands
 - Check the plugin: `claude plugin validate ./formup --profile directory --strict` (passes on 2026-12-21; needs Claude Code 2.1.305 or later).
 - Try it in a session: `claude --plugin-dir ./formup`.
@@ -32,5 +37,4 @@
 
 ## Defaults chosen on 2026-12-21, not yet confirmed by Pat
 - License of the plugin folder: MIT, copyright FormUp LLC. The app itself stays proprietary.
-- GitHub home: `thezeusexperience-lgtm/formup-claude-plugin`. The manifest's repository, documentation and support links use that name; change all three together if the repo moves.
 - Support link: the repository's issues page, with support@useformup.com in the README.
