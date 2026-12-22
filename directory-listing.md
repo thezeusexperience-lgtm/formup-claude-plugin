@@ -98,7 +98,7 @@ The repository can stay private through validation and submission (the portal as
 ## Open items before publishing
 
 1. **Server update.** Done 2026-12-21: version 1.7.0 is live with the title and the read-only or destructive annotation the directory requires on every tool. Check in the portal: the Tools step shows 45 tools and no flags.
-2. **Server address.** Done 2026-12-22: the server answers on `https://mcp.useformup.com/mcp`, a FormUp address with a FormUp favicon. The first address, `https://tzykkmuspvunijeawxtm.functions.supabase.co/mcp`, keeps working for people already connected. The connector listing must be changed to the new address in the portal before this repo's `.mcp.json` change is pushed, so the plugin's server stays matched to a registered connector.
+2. **Server address.** Done 2026-12-22: the server answers on `https://mcp.useformup.com/mcp`, a FormUp address with a FormUp favicon. The first address, `https://tzykkmuspvunijeawxtm.functions.supabase.co/mcp`, keeps working for people already connected. The connector listing's Server URL was changed to the new address in the portal on 2026-12-22 (the edit goes through review; the old address stays live until it is approved), and this repo's `.mcp.json` change was pushed after that.
 3. **Privacy policy.** Done 2026-12-21: section 4.1 "Connecting an AI Assistant" is live at useformup.com/privacy-policy.
 
 4. **Repository public.** Needed for the documentation link and for the plugin listing.
