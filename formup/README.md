@@ -1,7 +1,5 @@
 # FormUp for Claude
 
-![FormUp logo](logo.png)
-
 FormUp is construction management software for contractors: estimates, invoices, scheduling, time clock, crews, client records and e-signatures in one app. This plugin connects Claude to your FormUp company so you can ask about your jobs and get office work done in plain language.
 
 Ask things like:

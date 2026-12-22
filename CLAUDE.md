@@ -2,7 +2,7 @@
 
 ## What this is
 - The FormUp plugin bundle for Anthropic's Claude directory. Started 2026-12-21 when Pat asked to get FormUp "submitted properly as an official claude plugin directory".
-- The plugin is the `formup/` folder: `.claude-plugin/plugin.json`, `.mcp.json` (points at the FormUp MCP server), `skills/` (six skills), `README.md`, `LICENSE`, `logo.png`. People who install the plugin get only that folder.
+- The plugin is the `formup/` folder: `.claude-plugin/plugin.json`, `.mcp.json` (points at the FormUp MCP server), `skills/` (six skills), `README.md`, `LICENSE`. The listing icon is `.claude-plugin/icon.png`: the portal wants it there, and refuses a version whose README or any other file names a bundled image. People who install the plugin get only that folder.
 - Repo-root files are not part of the plugin: this handbook, `AGENTS.md`, `README.md`, `directory-listing.md` (the text for every field of the portal's two forms, plus open items).
 - This repository will be public. Nothing private goes in it: no customer names, no company ids, no tokens, no test logins.
 
@@ -35,7 +35,7 @@
 - No program code, hooks or scripts. If one is ever added, the README must say what it runs and what it sends.
 - Skills are instructions only, with no `allowed-tools`. Any step that changes FormUp or reaches a customer says to show the user first and wait for a yes.
 - Skills name tools and inputs exactly as the server defines them. Check `mcp/index.ts` and `_shared/mcpSales.ts` before editing a skill.
-- No `.DS_Store`, no binaries except the logo, every non-image file under 256 KiB.
+- No `.DS_Store`, no binaries except the icon, every non-image file under 256 KiB.
 - Plain words, no emojis and no arrow glyphs, same as everything else Pat reads.
 
 ## Defaults chosen on 2026-12-21, not yet confirmed by Pat

@@ -20,7 +20,7 @@
     "scheduling",
     "crm"
   ],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/thezeusexperience-lgtm/formup-claude-plugin/blob/main/formup/README.md",
   "supportUrl": "https://github.com/thezeusexperience-lgtm/formup-claude-plugin/issues",
   "privacyPolicyUrl": "https://useformup.com/privacy-policy",

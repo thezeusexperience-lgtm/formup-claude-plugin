@@ -49,7 +49,7 @@ You need a FormUp account. Get the app at useformup.com.
 
 **Support contact**: support@useformup.com
 
-**Icon**: the logo file in the formup folder (560 by 560 PNG).
+**Icon**: https://useformup.com/logo.png for the connector listing. The plugin carries its own copy as its icon file (560 by 560 PNG).
 
 ### Use cases
 
