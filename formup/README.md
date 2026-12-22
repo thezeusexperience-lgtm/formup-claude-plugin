@@ -18,11 +18,9 @@ Ask things like:
 
 Claude sees exactly what your FormUp login is allowed to see. Clients, texts, estimates and invoices are limited to office roles (owner, admin, manager, office, estimator). Money is limited to the roles the company owner allowed. A crew member who connects gets the schedule, tasks, reports and team tools, and nothing else.
 
-## Install and connect
+## Connect
 
-1. Install the FormUp plugin from the Claude directory.
-2. The first time Claude uses FormUp, a FormUp sign-in page opens. Sign in with your FormUp email and password and approve the connection.
-3. Ask Claude: "What's on my FormUp schedule today?"
+Add FormUp to Claude from the directory. The first time Claude uses FormUp, a FormUp sign-in page opens. Sign in with your FormUp email and password and approve the connection. Then ask Claude: "What's on my FormUp schedule today?"
 
 To disconnect, remove the connector in Claude's settings. Access ends as soon as it is removed.
 
@@ -30,7 +28,7 @@ To disconnect, remove the connector in Claude's settings. Access ends as soon as
 
 The plugin holds no program code. It has two parts:
 
-1. **A pointer to the FormUp server**, in the file named .mcp.json. Claude talks to FormUp's own server over HTTPS and nothing else.
+1. **A pointer to the FormUp server.** Claude talks to FormUp's own server over HTTPS and nothing else.
 2. **Six skills**, which are plain-text instructions that teach Claude how contractors use FormUp:
 
 | Skill | What it does |
@@ -81,7 +79,7 @@ FormUp does not move money through Claude. mark_invoice_paid and add_expense are
 ## Privacy and data
 
 - **Where your data goes.** Claude calls the FormUp server at `https://mcp.useformup.com/mcp`. That address is hosted on Vercel and passes each request to FormUp's backend, which runs on Supabase. The plugin contacts no other address, runs no code on your computer, and has no hooks or scripts.
-- **Sign-in.** OAuth 2.1 with PKCE. You sign in on FormUp's own page. Claude never sees your password. It holds an access token that expires and refreshes, and that you can revoke by removing the connector.
+- **Sign-in.** OAuth 2.1 with PKCE. You sign in on FormUp's own page. Claude never sees your password. Its access expires and renews by itself, and you can end it at any time by removing the connector.
 - **What Claude receives.** Only the results of the tools it calls for you, limited by your FormUp role. This can include names, phone numbers, emails and addresses of your clients and team, because that is what a contractor's records contain.
 - **What FormUp receives from Claude.** The tool name and the inputs for each call, such as a search term, a date or the text of a message you asked it to send. FormUp does not receive your conversation.
 - **Retention.** Connecting Claude stores nothing new beyond the connection record and a last-used time. Your FormUp data is kept as described in the privacy policy.
