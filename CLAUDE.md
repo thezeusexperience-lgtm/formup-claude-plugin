@@ -32,7 +32,10 @@
 - A few minutes after submitting, the connector was Approved ("Ready to publish") and shows the FormUp logo. The plugin's Listing tab reads its icon from `.claude-plugin/icon.png`; its page showed a letter placeholder while the scan was still running.
 - Inside Claude the connector's icon is the favicon of the server's address, which is Supabase's while the server answers on supabase.co. The custom icon replaces it in the directory listing only. A FormUp address for the server is what fixes that.
 - Privacy policy: section 4.1 "Connecting an AI Assistant" went live on useformup.com on 2026-12-21 (Pat: "if privacy policy needs updating on website, do it and deploy vercel"). Source folder: `~/Projects/formup-next-site-deployed-2026-12-21`.
-- Not done: Publish on the connector, making the repo public, Publish on the plugin once its scan and review pass.
+- Published 2026-12-21 (Pat: "Yes, publish"): the repo was made public and the connector's Publish was selected. The connector shows "Published. Live in the directory"; the portal says a new listing can take up to an hour to appear. Its page is https://claude.ai/directory/manage/formup.
+- Plugin after that: its security scan had passed on `b32aea3`, but it could not go live from a private repo. With the repo public, "Submit latest version" was selected on its page (https://claude.ai/directory/manage/plugins/968cded4-a368-469d-af6e-190717f7e4ff) and the check was still running when last seen. Next: the directory policy result, possibly a reviewer, then Publish.
+- Local `main` is ahead of GitHub by note-only commits, held back so the scanned commit stays the latest version. Push them with the next real change, or once the plugin is live.
+- Not done: the plugin going live.
 
 ## Commands
 - Check the plugin: `claude plugin validate ./formup --profile directory --strict` (passes on 2026-12-21; needs Claude Code 2.1.305 or later).
