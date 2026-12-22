@@ -1,0 +1,28 @@
+{
+  "name": "formup",
+  "displayName": "FormUp",
+  "version": "1.0.0",
+  "description": "Run your contracting business from Claude with FormUp: jobs, schedule, crews, clients, estimates, e-signatures, invoices and job costs.",
+  "author": {
+    "name": "FormUp LLC",
+    "email": "support@useformup.com",
+    "url": "https://useformup.com"
+  },
+  "homepage": "https://useformup.com",
+  "repository": "https://github.com/thezeusexperience-lgtm/formup-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "construction",
+    "contractors",
+    "field-service",
+    "estimates",
+    "invoices",
+    "scheduling",
+    "crm"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://github.com/thezeusexperience-lgtm/formup-claude-plugin/blob/main/formup/README.md",
+  "supportUrl": "https://github.com/thezeusexperience-lgtm/formup-claude-plugin/issues",
+  "privacyPolicyUrl": "https://useformup.com/privacy-policy",
+  "termsOfServiceUrl": "https://useformup.com/terms"
+}

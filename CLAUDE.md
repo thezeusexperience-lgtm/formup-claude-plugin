@@ -1,0 +1,36 @@
+# FormUp plugin for Claude
+
+## What this is
+- The FormUp plugin bundle for Anthropic's Claude directory. Started 2026-12-21 when Pat asked to get FormUp "submitted properly as an official claude plugin directory".
+- The plugin is the `formup/` folder: `.claude-plugin/plugin.json`, `.mcp.json` (points at the FormUp MCP server), `skills/` (six skills), `README.md`, `LICENSE`, `logo.png`. People who install the plugin get only that folder.
+- Repo-root files are not part of the plugin: this handbook, `AGENTS.md`, `README.md`, `directory-listing.md` (the text for every field of the portal's two forms, plus open items).
+- This repository will be public. Nothing private goes in it: no customer names, no company ids, no tokens, no test logins.
+
+## Where the server lives
+- The MCP server is the `mcp` edge function in the app repo, `~/Projects/form-up-app/supabase/functions/mcp/index.ts`, Supabase project `tzykkmuspvunijeawxtm`. Its rules are in that repo's `CLAUDE.md`.
+- Tool titles and read-only or destructive annotations live in `supabase/functions/_shared/mcpToolMeta.ts` there. A new tool needs a row in that file and, if contractors will use it through Claude, a line in `formup/README.md` here.
+- The tool lists and counts in `formup/README.md` and `directory-listing.md` (45 tools: 30 read, 15 write) must match the server.
+
+## How submission works (checked 2026-12-21)
+- The only route is the portal at https://claude.ai/directory/manage on a paid Claude plan. Pull requests to anthropics/claude-plugins-official are not read.
+- Two submissions: the server as an MCP connector, then this repo as a Plugin bundle with plugin path `formup`. Pair them.
+- Submitting means ticking legal acknowledgements. That step is Pat's.
+- The repo may stay private through validation and submission; it must be public before the listing goes live.
+- After the listing is live, a push to `main` is a new plugin version: it is scanned again. Raise `version` in `plugin.json` with every change.
+
+## Commands
+- Check the plugin: `claude plugin validate ./formup --profile directory --strict` (passes on 2026-12-21; needs Claude Code 2.1.305 or later).
+- Try it in a session: `claude --plugin-dir ./formup`.
+- The portal's Validate button checks more than the command does (README length, license, name taken).
+
+## Rules for the plugin folder
+- No program code, hooks or scripts. If one is ever added, the README must say what it runs and what it sends.
+- Skills are instructions only, with no `allowed-tools`. Any step that changes FormUp or reaches a customer says to show the user first and wait for a yes.
+- Skills name tools and inputs exactly as the server defines them. Check `mcp/index.ts` and `_shared/mcpSales.ts` before editing a skill.
+- No `.DS_Store`, no binaries except the logo, every non-image file under 256 KiB.
+- Plain words, no emojis and no arrow glyphs, same as everything else Pat reads.
+
+## Defaults chosen on 2026-12-21, not yet confirmed by Pat
+- License of the plugin folder: MIT, copyright FormUp LLC. The app itself stays proprietary.
+- GitHub home: `thezeusexperience-lgtm/formup-claude-plugin`. The manifest's repository, documentation and support links use that name; change all three together if the repo moves.
+- Support link: the repository's issues page, with support@useformup.com in the README.
