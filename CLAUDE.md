@@ -8,6 +8,7 @@
 
 ## Where the server lives
 - The MCP server is the `mcp` edge function in the app repo, `~/Projects/form-up-app/supabase/functions/mcp/index.ts`, Supabase project `tzykkmuspvunijeawxtm`. Its rules are in that repo's `CLAUDE.md`.
+- Addresses since 2026-12-22: `https://mcp.useformup.com/mcp` is the one to name everywhere (a FormUp host with a FormUp favicon; Vercel project `formup-mcp-host`, folder `~/Projects/formup-mcp-host`, which has its own `CLAUDE.md`). The first address, `https://tzykkmuspvunijeawxtm.functions.supabase.co/mcp`, keeps working for good and must not be redirected or retired: people are connected on it.
 - Tool titles and read-only or destructive annotations live in `supabase/functions/_shared/mcpToolMeta.ts` there. A new tool needs a row in that file and, if contractors will use it through Claude, a line in `formup/README.md` here.
 - The tool lists and counts in `formup/README.md` and `directory-listing.md` (45 tools: 30 read, 15 write) must match the server.
 
@@ -30,11 +31,11 @@
 - While the plugin is with Anthropic, do not push to `main` unless it is a fix for a finding: every push is a new version and a new scan. This note was committed locally and left unpushed for that reason; it rides along with the next real change.
 - After approval: select Publish on each listing. The plugin cannot be published until the repo is public.
 - A few minutes after submitting, the connector was Approved ("Ready to publish") and shows the FormUp logo. The plugin's Listing tab reads its icon from `.claude-plugin/icon.png`; its page showed a letter placeholder while the scan was still running.
-- Inside Claude the connector's icon is the favicon of the server's address, which is Supabase's while the server answers on supabase.co. The custom icon replaces it in the directory listing only. A FormUp address for the server is what fixes that.
+- Inside Claude the connector's icon is the favicon of the server's address. On supabase.co that is Supabase's icon; the custom icon replaces it in the directory listing only. The FormUp address (2026-12-22) serves the FormUp mark at `/favicon.ico`; the icon in Claude changes only after the listing names that address, and Claude may keep the old icon cached for a while. Not yet seen changed.
 - Privacy policy: section 4.1 "Connecting an AI Assistant" went live on useformup.com on 2026-12-21 (Pat: "if privacy policy needs updating on website, do it and deploy vercel"). Source folder: `~/Projects/formup-next-site-deployed-2026-12-21`.
 - Published 2026-12-21 (Pat: "Yes, publish"): the repo was made public and the connector's Publish was selected. The connector shows "Published. Live in the directory"; the portal says a new listing can take up to an hour to appear. Its page is https://claude.ai/directory/manage/formup.
 - Plugin after that: its security scan had passed on `b32aea3`, but it could not go live from a private repo. With the repo public, "Submit latest version" was selected on its page (https://claude.ai/directory/manage/plugins/968cded4-a368-469d-af6e-190717f7e4ff) and the check was still running when last seen. Next: the directory policy result, possibly a reviewer, then Publish.
-- Local `main` is ahead of GitHub by note-only commits, held back so the scanned commit stays the latest version. Push them with the next real change, or once the plugin is live.
+- Local `main` is ahead of GitHub and not pushed. It holds note-only commits and, since 2026-12-22, the address change (Pat, 2026-12-21: "yes build it"): `.mcp.json` names `https://mcp.useformup.com/mcp`, `plugin.json` is version 1.0.1, and the README and `directory-listing.md` say the same. Push order matters: first the connector listing's address is changed to the new one in the portal (Pat's step, at https://claude.ai/directory/manage/formup; it may go back through review), then this repo is pushed once. Pushed the other way round, the plugin would name a server that matches no registered connector. A push is a new plugin version and a new scan.
 - Not done: the plugin going live.
 
 ## Commands

@@ -2,7 +2,7 @@
   "mcpServers": {
     "formup": {
       "type": "http",
-      "url": "https://tzykkmuspvunijeawxtm.functions.supabase.co/mcp"
+      "url": "https://mcp.useformup.com/mcp"
     }
   }
 }

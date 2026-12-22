@@ -8,7 +8,7 @@ Rules checked on 2026-12-21 against claude.com/docs (connectors/building/submiss
 
 | Step | What to enter |
 | - | - |
-| 1. Connection | `https://tzykkmuspvunijeawxtm.functions.supabase.co/mcp`, or pick the FormUp custom connector already added to Claude. One URL for every user. |
+| 1. Connection | `https://mcp.useformup.com/mcp` (since 2026-12-22; the listing was first approved on `https://tzykkmuspvunijeawxtm.functions.supabase.co/mcp`, which still works). One URL for every user. |
 | 2. Tools | Syncs by itself. Expect 45 tools: 30 read, 15 write, none flagged. If any are flagged for a missing title or annotation, the server update of 2026-12-21 (version 1.7.0) is not live yet. |
 | 3. Listing | See Listing text below. |
 | 4. Use cases | See Use cases below. Reads and writes: both. |
@@ -98,7 +98,7 @@ The repository can stay private through validation and submission (the portal as
 ## Open items before publishing
 
 1. **Server update.** Done 2026-12-21: version 1.7.0 is live with the title and the read-only or destructive annotation the directory requires on every tool. Check in the portal: the Tools step shows 45 tools and no flags.
-2. **Server address.** The review criteria say the server's domain should match the service. FormUp's server answers on a supabase.co address, which is disclosed in the README. If a reviewer objects, the fix is to serve it from a useformup.com address.
+2. **Server address.** Done 2026-12-22: the server answers on `https://mcp.useformup.com/mcp`, a FormUp address with a FormUp favicon. The first address, `https://tzykkmuspvunijeawxtm.functions.supabase.co/mcp`, keeps working for people already connected. The connector listing must be changed to the new address in the portal before this repo's `.mcp.json` change is pushed, so the plugin's server stays matched to a registered connector.
 3. **Privacy policy.** Done 2026-12-21: section 4.1 "Connecting an AI Assistant" is live at useformup.com/privacy-policy.
 
 4. **Repository public.** Needed for the documentation link and for the plugin listing.

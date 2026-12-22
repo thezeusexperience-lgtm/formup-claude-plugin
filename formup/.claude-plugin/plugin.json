@@ -1,7 +1,7 @@
 {
   "name": "formup",
   "displayName": "FormUp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Run your contracting business from Claude with FormUp: jobs, schedule, crews, clients, estimates, e-signatures, invoices and job costs.",
   "author": {
     "name": "FormUp LLC",

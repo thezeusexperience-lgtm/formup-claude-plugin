@@ -80,7 +80,7 @@ FormUp does not move money through Claude. mark_invoice_paid and add_expense are
 
 ## Privacy and data
 
-- **Where your data goes.** Claude calls the FormUp server at `https://tzykkmuspvunijeawxtm.functions.supabase.co/mcp`. FormUp's backend runs on Supabase, which is why the address ends in supabase.co. The plugin contacts no other service, runs no code on your computer, and has no hooks or scripts.
+- **Where your data goes.** Claude calls the FormUp server at `https://mcp.useformup.com/mcp`. That address is hosted on Vercel and passes each request to FormUp's backend, which runs on Supabase. The plugin contacts no other address, runs no code on your computer, and has no hooks or scripts.
 - **Sign-in.** OAuth 2.1 with PKCE. You sign in on FormUp's own page. Claude never sees your password. It holds an access token that expires and refreshes, and that you can revoke by removing the connector.
 - **What Claude receives.** Only the results of the tools it calls for you, limited by your FormUp role. This can include names, phone numbers, emails and addresses of your clients and team, because that is what a contractor's records contain.
 - **What FormUp receives from Claude.** The tool name and the inputs for each call, such as a search term, a date or the text of a message you asked it to send. FormUp does not receive your conversation.
