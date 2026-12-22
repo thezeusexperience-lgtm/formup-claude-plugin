@@ -29,7 +29,10 @@
 - Submitted 2026-12-21: Pat ticked the acknowledgements and submitted both ("both submitted"). Seen in the portal right after: the connector "In review" (a reviewer is checking the listing), the plugin "Scanning" (security scan running). Status and reviewer feedback are at https://claude.ai/directory/manage; review mail goes to Pat's Claude sign-in address.
 - While the plugin is with Anthropic, do not push to `main` unless it is a fix for a finding: every push is a new version and a new scan. This note was committed locally and left unpushed for that reason; it rides along with the next real change.
 - After approval: select Publish on each listing. The plugin cannot be published until the repo is public.
-- Not done: the privacy policy section on useformup.com, making the repo public, Publish.
+- A few minutes after submitting, the connector was Approved ("Ready to publish") and shows the FormUp logo. The plugin's Listing tab reads its icon from `.claude-plugin/icon.png`; its page showed a letter placeholder while the scan was still running.
+- Inside Claude the connector's icon is the favicon of the server's address, which is Supabase's while the server answers on supabase.co. The custom icon replaces it in the directory listing only. A FormUp address for the server is what fixes that.
+- Privacy policy: section 4.1 "Connecting an AI Assistant" went live on useformup.com on 2026-12-21 (Pat: "if privacy policy needs updating on website, do it and deploy vercel"). Source folder: `~/Projects/formup-next-site-deployed-2026-12-21`.
+- Not done: Publish on the connector, making the repo public, Publish on the plugin once its scan and review pass.
 
 ## Commands
 - Check the plugin: `claude plugin validate ./formup --profile directory --strict` (passes on 2026-12-21; needs Claude Code 2.1.305 or later).

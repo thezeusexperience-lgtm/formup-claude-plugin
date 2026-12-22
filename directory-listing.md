@@ -99,8 +99,6 @@ The repository can stay private through validation and submission (the portal as
 
 1. **Server update.** Done 2026-12-21: version 1.7.0 is live with the title and the read-only or destructive annotation the directory requires on every tool. Check in the portal: the Tools step shows 45 tools and no flags.
 2. **Server address.** The review criteria say the server's domain should match the service. FormUp's server answers on a supabase.co address, which is disclosed in the README. If a reviewer objects, the fix is to serve it from a useformup.com address.
-3. **Privacy policy.** The policy at useformup.com/privacy-policy does not mention AI assistant connections. Proposed section:
-
-   > **Connecting an AI assistant.** You can connect an AI assistant such as Claude or ChatGPT to your FormUp account. You sign in on a FormUp page and approve the connection; the assistant never receives your password. Once connected, the assistant can read and change the same records your FormUp role allows, and only when you ask it to. FormUp receives the request the assistant makes (for example a search term, a date, or the text of a message you asked it to send) and returns the result. FormUp does not receive your conversation with the assistant. What the assistant's provider does with the results is covered by that provider's own privacy policy. You can end the connection at any time by removing it in the assistant's settings or by revoking it in FormUp under Connect AI.
+3. **Privacy policy.** Done 2026-12-21: section 4.1 "Connecting an AI Assistant" is live at useformup.com/privacy-policy.
 
 4. **Repository public.** Needed for the documentation link and for the plugin listing.
