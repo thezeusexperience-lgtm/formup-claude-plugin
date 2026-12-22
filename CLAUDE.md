@@ -26,7 +26,10 @@
   - Plugin form (6 steps): filled through Compliance on Pat's "Tick it and continue". The upload-consent box for the private repo is ticked. Validation passed with 5 warnings, all expected (the four listing URL fields and `icon` are read only by the directory). The first run said "will be refused" because the README showed the bundled logo; fixed by moving it to `.claude-plugin/icon.png`. Data handling answers: reads and stores personal data, no other services, retained longer than 30 days (records Claude creates stay in FormUp), not for under 18. Auto-publish was on by default and left on. Left for Pat: the four boxes on Compliance, Review and submit.
   - The Content step shows the server as Unregistered and says its address "looks like the directory listing supabase". It becomes registered once the connector is submitted. This is the visible cost of the supabase.co address.
   - The listing shows "by thezeusexperience-lgtm via GitHub" next to the author FormUp LLC.
-- Not done: the two submissions, the privacy policy section, making the repo public.
+- Submitted 2026-12-21: Pat ticked the acknowledgements and submitted both ("both submitted"). Seen in the portal right after: the connector "In review" (a reviewer is checking the listing), the plugin "Scanning" (security scan running). Status and reviewer feedback are at https://claude.ai/directory/manage; review mail goes to Pat's Claude sign-in address.
+- While the plugin is with Anthropic, do not push to `main` unless it is a fix for a finding: every push is a new version and a new scan. This note was committed locally and left unpushed for that reason; it rides along with the next real change.
+- After approval: select Publish on each listing. The plugin cannot be published until the repo is public.
+- Not done: the privacy policy section on useformup.com, making the repo public, Publish.
 
 ## Commands
 - Check the plugin: `claude plugin validate ./formup --profile directory --strict` (passes on 2026-12-21; needs Claude Code 2.1.305 or later).
