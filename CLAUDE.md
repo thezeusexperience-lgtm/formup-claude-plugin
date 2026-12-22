@@ -21,7 +21,10 @@
 ## State on 2026-12-21
 - Server version 1.7.0 (titles and annotations on all 45 tools) is live: deployed on Pat's "go" and checked against the local source.
 - This repo is on GitHub as `thezeusexperience-lgtm/formup-claude-plugin`, private, branch `main`, pushed on the same "go". The manifest's repository, documentation and support links use that name; change all three together if the repo moves. Making it public is Pat's call.
-- Not done: the two portal submissions, the privacy policy section, making the repo public.
+- Portal forms filled on 2026-12-21 (Pat: "Fill the forms"), nothing submitted. The drafts live only in the two Chrome tabs they were typed in; closing a tab loses that draft, and `directory-listing.md` has the text to retype.
+  - Connector form (7 steps in the portal, not the 10 the docs list): filled through Compliance. The portal read 45 tools, 30 read-only and 15 write, none flagged. Categories chosen: Productivity, Sales and marketing. Icon: https://useformup.com/logo.png. Left for Pat: the "I have run every tool" box, the seven policy boxes, Review and submit.
+  - Plugin form (6 steps): repository, path `formup` and branch `main` entered. Validate will not run on a private repo until the box "Upload this private repository's source to Anthropic for scanning and review" is ticked, or the repo is made public. Both are Pat's call, so the form stops at step 1.
+- Not done: the two submissions, the privacy policy section, making the repo public.
 
 ## Commands
 - Check the plugin: `claude plugin validate ./formup --profile directory --strict` (passes on 2026-12-21; needs Claude Code 2.1.305 or later).
